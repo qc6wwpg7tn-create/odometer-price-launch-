@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Price Reveal</title>
+
+<!-- Odometer CSS -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css"/>
+
+<style>
+body {
+  background: black;
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.odometer {
+  font-size: 80px;
+  background: #111;
+  padding: 20px 40px;
+  border-radius: 10px;
+  letter-spacing: 4px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Special Price Reveal</h1>
+<div id="price" class="odometer">99999</div>
+
+<!-- Odometer JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/odometer.min.js"></script>
+
+<script>
+const price = document.getElementById("price");
+
+setTimeout(() => { price.innerHTML = 49999; }, 1000);
+setTimeout(() => { price.innerHTML = 9999;  }, 2500);
+setTimeout(() => { price.innerHTML = 999;   }, 4000);
+setTimeout(() => { price.innerHTML = 199;   }, 5500);
+</script>
+
+</body>
+</html>
